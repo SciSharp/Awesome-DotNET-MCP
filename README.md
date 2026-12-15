@@ -165,6 +165,8 @@ All current MCP servers are not in one language. Here is a list from official re
 - [McpProbe](https://github.com/ShmueLior/mcpprobe) - Test kit and CLI for .NET MCP servers: in-memory host, assertions, tool-surface snapshots, and lint.
 
 
+- [No Stairs Please MCP](https://nostairsplease.com/mcp) - Remote MCP server for querying small live-music venues and booking contacts across all 50 US states ([directory](https://nostairsplease.com/), [venues](https://nostairsplease.com/venues)).
+
 ## Learns
 
 ### Articles
