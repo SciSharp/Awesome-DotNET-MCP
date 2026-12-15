@@ -90,6 +90,7 @@ All current MCP servers are not in one language. Here is a list from official re
 - [RemoteCmd](https://github.com/nks-hub/remote-cmd) - Self-hosted relay in .NET 9 with a built-in MCP server that runs commands and moves files on machines behind NAT
 - [solidworks_mcp](https://github.com/lqepoch/solidworks_mcp) - SolidWorksMcp 是一款计划中的 .NET 10/C# 企业级 MCP 服务器和确定性工程绘图编译器，适用于授权的本地安装 SOLIDWORKS。该项目有意以小规模、可测试的问题驱动增量构建。
 - [postgresql-sharp-mcp](https://github.com/codegiveness/postgresql-sharp-mcp) - PostgreSQL MCP server in C# with Npgsql for AI assistants: live database discovery, schema inspection, SQL that is read-only by default, EXPLAIN plans with optional HypoPG what-if indexes, index analysis and health checks. Ships as a .NET tool, an npm package and self-contained archives.
+- [Textida](https://github.com/nks-hub/textida) - Avalonia text editor on .NET 10 (NativeAOT) with a built-in stdio MCP server that searches shared tabs, queries log lines by level and proposes text or byte edits for the user to review
 
 #### Official
 - [FileSystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) - Secure file operations with configurable access controls.
