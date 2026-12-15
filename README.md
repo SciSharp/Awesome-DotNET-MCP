@@ -87,8 +87,10 @@ All current MCP servers are not in one language. Here is a list from official re
 - [Connapse](https://github.com/Destrayon/Connapse) - Self-hosted knowledge backend for AI agents with hybrid vector + keyword search, container-isolated indexes, and 11 MCP tools
 - [tomasfil/blazedex](https://github.com/tomasfil/blazedex) - Blazor/Razor MCP server for .NET 10. Roslyn-backed indexing resolves component usages, event handlers, and routes to exact `.razor:line:col` via the Razor source generator's `#line` directives. 20 tools across discovery, usage tracing, API introspection, quality lints (render-mode conflicts, dead routes, unused components), and one safe edit. Elastic License 2.0 (source-available).
 - [GameDev-MCP-Server](https://github.com/IvanMurzak/GameDev-MCP-Server) - Engine-agnostic MCP server exposing game-engine editor and runtime tools to AI agents, connecting Unity, Godot, and Unreal; the Unity-MCP/Godot-MCP/Unreal-MCP engine plugins built on it are open-source (Apache-2.0, public repos).
+- [RemoteCmd](https://github.com/nks-hub/remote-cmd) - Self-hosted relay in .NET 9 with a built-in MCP server that runs commands and moves files on machines behind NAT
 - [solidworks_mcp](https://github.com/lqepoch/solidworks_mcp) - SolidWorksMcp 是一款计划中的 .NET 10/C# 企业级 MCP 服务器和确定性工程绘图编译器，适用于授权的本地安装 SOLIDWORKS。该项目有意以小规模、可测试的问题驱动增量构建。
-- [Equibles](https://github.com/daniel3303/Equibles) - Self-hosted, open-source (AGPL-3.0) financial data MCP server on .NET 10: SEC filings, XBRL financial statements, 13F holdings, insider and congressional trades, short interest, FRED indicators and daily stock prices, served as MCP tools and runnable with Docker.
+- [postgresql-sharp-mcp](https://github.com/codegiveness/postgresql-sharp-mcp) - PostgreSQL MCP server in C# with Npgsql for AI assistants: live database discovery, schema inspection, SQL that is read-only by default, EXPLAIN plans with optional HypoPG what-if indexes, index analysis and health checks. Ships as a .NET tool, an npm package and self-contained archives.
+- [Equibles](https://github.com/daniel3303/Equibles) - Self-hosted, open-source (AGPL-3.0) financial data MCP server on .NET 10: SEC filings, XBRL financial statements, 13F holdings, insider and congressional trades, short interest and FRED indicators, plus daily stock prices through a connected Equibles account, served as MCP tools and runnable with Docker.
 
 #### Official
 - [FileSystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) - Secure file operations with configurable access controls.
@@ -109,6 +111,7 @@ All current MCP servers are not in one language. Here is a list from official re
 - [Raygun](https://github.com/MindscapeHQ/mcp-server-raygun) - Interact with your crash reporting and real using monitoring data on your Raygun account.
 - [Kagi](https://github.com/ac3xx/mcp-servers-kagi) - A Model Context Protocol server implementation for Kagi's API.
 - [Exa.ai](https://github.com/theishangoswami/exa-mcp-server) - Use the Exa AI Search API for web searches.
+- [SpecStream](https://specstream.ai/docs/mcp) - Live web data engine with Search and Extract APIs.
 - [Youtube](https://github.com/anaisbetts/mcp-youtube) - Uses `yt-dlp` to download subtitles from YouTube.
 - [AppleScript](https://github.com/joshrutkowski/applescript-mcp) - Implements interaction with macOS via AppleScript.
 - [Make](https://github.com/integromat/make-mcp-server) - Turn Make scenarios into callable tools for AI assistants.
@@ -134,6 +137,10 @@ All current MCP servers are not in one language. Here is a list from official re
 ### Go
 - [Filesystem](https://github.com/mark3labs/mcp-filesystem-server) - File operations with configurable access controls.
 
+### TypeScript
+
+- [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - Local stdio MCP tools for x402 offer inspection, bounded payment preparation, status and receipts; Apple Silicon macOS and Node 24 only.
+
 ## Tools
 
 ### Official
@@ -156,7 +163,10 @@ All current MCP servers are not in one language. Here is a list from official re
 - [Fast MCP](https://github.com/jlowin/fastmcp) - Create tools, expose resources, and define prompts with clean Pythonic code.
 - [MCPP.NET](https://github.com/xuzeyu91/MCPP.Net) - MCPP.Net is an implementation of the Model Context Protocol (MCP) server based on.NET 8, which supports dynamically converting Swagger APIs into MCP tools, enabling AI tools to call these APIs via the MCP protocol.
 - [McpServerToolGenerator/](https://github.com/dotnetspark/McpServerToolGenerator/) - McpServerToolsGenerator is a Roslyn incremental source generator for C# that automatically generates static tool classes for server-side tools in the ModelContextProtocol (MCP) ecosystem
+- [McpProbe](https://github.com/ShmueLior/mcpprobe) - Test kit and CLI for .NET MCP servers: in-memory host, assertions, tool-surface snapshots, and lint.
 
+
+- [No Stairs Please MCP](https://nostairsplease.com/mcp) - Remote MCP server for querying small live-music venues and booking contacts across all 50 US states ([directory](https://nostairsplease.com/), [venues](https://nostairsplease.com/venues)).
 
 ## Learns
 
