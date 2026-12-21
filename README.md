@@ -22,6 +22,7 @@ The Model Context Protocol (MCP) is an open protocol published by [Anthropic](ht
 - [MCPSharp](https://github.com/afrise/MCPSharp) - MCPSharp is a .NET library that helps you build Model Context Protocol (MCP) servers and clients
 - [mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) - This open-source curriculum is designed to teach the concepts and fundamentals of the Model Context Protocol (MCP), with practical examples in .NET, Java, TypeScript, JavaScript and Python
 - [McpDotNet.Extensions.SemanticKernel](https://github.com/StefH/McpDotNet.Extensions.SemanticKernel) - Microsoft SemanticKernel integration for the Model Context Protocol using mcpdotnet. Enables seamless use of MCP tools as AI functions.
+- [OneModelContext](https://recursiveai.org/onemodelcontext/) - A .NET SDK for the Model Context Protocol, client and server: the 2026-07-28 revision and the older ones behind one API, stdio and Streamable HTTP, tools, resources and prompts declared with attributes, and OAuth on both sides. ([repo](https://github.com/recursive-ai-oss/onemodelcontext-csharp))
 
 ### Offcial
 - [Python](https://github.com/modelcontextprotocol/python-sdk) - Official Python SDK.
