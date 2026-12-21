@@ -168,6 +168,7 @@ All current MCP servers are not in one language. Here is a list from official re
 
 
 - [No Stairs Please MCP](https://nostairsplease.com/mcp) - Remote MCP server for querying small live-music venues and booking contacts across all 50 US states ([directory](https://nostairsplease.com/), [venues](https://nostairsplease.com/venues)).
+- [Health Vietnam MCP](https://github.com/healthvietnam/healthvietnam.com) - Zero-auth read-only Remote MCP server (`https://healthvietnam.com/mcp`) exposing 12 tools for 60 validated clinical/nutrition calculators, 52 health quiz methodologies, ICD-10/WHO ATC hubs, medical guides, and 134,700+ Vietnam facilities across 8 languages, plus 5 CC-BY-4.0 `SKILL.md` skills.
 
 ## Learns
 
