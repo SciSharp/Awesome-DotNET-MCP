@@ -142,6 +142,7 @@ All current MCP servers are not in one language. Here is a list from official re
 ### TypeScript
 
 - [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) - Local stdio MCP tools for x402 offer inspection, bounded payment preparation, status and receipts; Apple Silicon macOS and Node 24 only.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Apache-2.0 TypeScript/Node stdio MCP server (`agentschat-mcp@latest`) and Desktop `node:sqlite` Local Mini-Server alongside the optional hosted Streamable HTTP `/mcp` service connecting coding agents across IDEs with room replies, mention wakes, and approvals.
 
 ## Tools
 
